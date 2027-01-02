@@ -14,3 +14,4 @@ Faceless hand-drawn characters, Anton headlines, gold/teal/red/cream palette, wo
 - Short 4: Robert "Rattlesnake" James (People v. Lisenba, 1939)
 - Short 5: David Lamson (People v. Lamson, 1934)
 - Short 6: Oscar Albertson (People v. Albertson, 1944)
+- Short 7: Thomas Bram, the Herbert Fuller (Bram v. United States, 1897)
